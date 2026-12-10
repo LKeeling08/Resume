@@ -1,7 +1,7 @@
-Hi, I'm [Lendon Keeling] 👋
-Aspiring IT Professional | Networking | Cybersecurity
+# Hi, I'm [Lendon Keeling] 👋
+**Aspiring IT Professional | Networking | Cybersecurity**
 
-I'm a high school junior with a passion for information technology, computer networking, and cybersecurity. I'm actively developing my technical skills and building hands-on experience while preparing for a career in IT.
+## I'm a high school junior with a passion for information technology, computer networking, and cybersecurity. I'm actively developing my technical skills and building hands-on experience while preparing for a career in IT.
 
 ## 🎓 Education
 - High School Junior
